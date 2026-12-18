@@ -1,0 +1,768 @@
+{
+  "generated_at_utc": "2026-12-17T18:10:54Z",
+  "sanitized": true,
+  "redaction_policy": "public-release-zero-pii",
+  "sessions_scanned": {
+    "Antigravity": 144,
+    "Hermes": 98,
+    "Codex": 312,
+    "DSH": 109
+  },
+  "canonical_skills_cataloged": 489,
+  "activated_skills_found": 57,
+  "top50_count": 50,
+  "skills": [
+    {
+      "rank": 1,
+      "name": "hermes-agent",
+      "slug": "01-hermes-agent",
+      "repo_path": "skills/01-hermes-agent/SKILL.md",
+      "hits": 147,
+      "sessions": 38,
+      "by_agent": {
+        "Hermes": 147
+      },
+      "source": "hermes-user",
+      "bytes": 13329,
+      "sha256": "2eeb343e6700d7363004662f8ab967305f0015c13518743155116c3a1ab2431a",
+      "description": "Use, configure, theme, extend, and orchestrate Hermes Agent."
+    },
+    {
+      "rank": 2,
+      "name": "computer-use",
+      "slug": "02-computer-use",
+      "repo_path": "skills/02-computer-use/SKILL.md",
+      "hits": 69,
+      "sessions": 47,
+      "by_agent": {
+        "Hermes": 3,
+        "Codex": 66
+      },
+      "source": "hermes-user",
+      "bytes": 17989,
+      "sha256": "1285c93412beed3b8851595d71f49346aca99b1192b10d913b539035fedd2056",
+      "description": "Drive the desktop background-first; escalate on signal."
+    },
+    {
+      "rank": 3,
+      "name": "hermes-model-routing",
+      "slug": "03-hermes-model-routing",
+      "repo_path": "skills/03-hermes-model-routing/SKILL.md",
+      "hits": 69,
+      "sessions": 28,
+      "by_agent": {
+        "Hermes": 58,
+        "DSH": 11
+      },
+      "source": "hermes-user",
+      "bytes": 24957,
+      "sha256": "d569b303aa0646e20d9d944a6ab0c25942802208815aab710c5714bce162fe4b",
+      "description": "Use when fixing Hermes routes or the local llama server."
+    },
+    {
+      "rank": 4,
+      "name": "openai-docs",
+      "slug": "04-openai-docs",
+      "repo_path": "skills/04-openai-docs/SKILL.md",
+      "hits": 21,
+      "sessions": 16,
+      "by_agent": {
+        "Codex": 21
+      },
+      "source": "codex-user",
+      "bytes": 3064,
+      "sha256": "7dcd7d5ea2817d4069562a506b4381bb8b1b45f7d6ebe0e316bcaf36a341e2ac",
+      "description": "API first-timers, Codex/Work Q&A. If the user already has an OpenAI API integration, skip this skill for API questions and use the developer docs. Read this..."
+    },
+    {
+      "rank": 5,
+      "name": "dsh-model-providers",
+      "slug": "05-dsh-model-providers",
+      "repo_path": "skills/05-dsh-model-providers/SKILL.md",
+      "hits": 14,
+      "sessions": 9,
+      "by_agent": {
+        "Hermes": 14
+      },
+      "source": "hermes-user",
+      "bytes": 10762,
+      "sha256": "4e26e9a25600d87896a896664482e9b0391885a91b4a5adc483dc0ac8cd2b34d",
+      "description": "Use when adding or debugging a DSH model provider."
+    },
+    {
+      "rank": 6,
+      "name": "swarm",
+      "slug": "06-swarm",
+      "repo_path": "skills/06-swarm/SKILL.md",
+      "hits": 12,
+      "sessions": 12,
+      "by_agent": {
+        "Antigravity": 12
+      },
+      "source": "gemini-builtin",
+      "bytes": 20946,
+      "sha256": "7d958ec8aea222825d0accb324f528d7c45cb426d3f73c4797c666cf45c0c237",
+      "description": "(Preview & Quota Heavy) Run a swarm: several agents working in parallel on one task, each in its own conversation, collaborating through a shared message boa..."
+    },
+    {
+      "rank": 7,
+      "name": "swarm_monitor",
+      "slug": "07-swarm_monitor",
+      "repo_path": "skills/07-swarm_monitor/SKILL.md",
+      "hits": 12,
+      "sessions": 12,
+      "by_agent": {
+        "Antigravity": 12
+      },
+      "source": "gemini-builtin",
+      "bytes": 5897,
+      "sha256": "462cd202225cb08e7ee8f3891940de91c44a61021869ed388f46767dda2cdf87",
+      "description": "ONLY for the native-swarm worker whose brief says it is the monitor. On a timer, it checks whether the whole swarm has stalled and calls on the one member wh..."
+    },
+    {
+      "rank": 8,
+      "name": "swarm_pane",
+      "slug": "08-swarm_pane",
+      "repo_path": "skills/08-swarm_pane/SKILL.md",
+      "hits": 12,
+      "sessions": 12,
+      "by_agent": {
+        "Antigravity": 12
+      },
+      "source": "gemini-builtin",
+      "bytes": 2066,
+      "sha256": "64d9281a62c2568a54dffb5b446a93e580250611faeeb8fb0482f461e504e361",
+      "description": "ONLY for the coordinator of an active /swarm session. What the coordinator writes so the Swarm UI's Overview can show the swarm's goal, its groups of work an..."
+    },
+    {
+      "rank": 9,
+      "name": "modern-web-guidance",
+      "slug": "09-modern-web-guidance",
+      "repo_path": "skills/09-modern-web-guidance/SKILL.md",
+      "hits": 12,
+      "sessions": 10,
+      "by_agent": {
+        "Antigravity": 12
+      },
+      "source": "agents-user",
+      "bytes": 8956,
+      "sha256": "a7d4ef83cd43097ba2f79da609c1c608602802b1a9d53ac49d7f656e09d42b91",
+      "description": "Search tool for modern web development best practices. MANDATORY: Execute FIRST for all HTML/CSS and clientside JS tasks. Do NOT skip — web APIs evolve rapid..."
+    },
+    {
+      "rank": 10,
+      "name": "hermes-provider-auth",
+      "slug": "10-hermes-provider-auth",
+      "repo_path": "skills/10-hermes-provider-auth/SKILL.md",
+      "hits": 12,
+      "sessions": 3,
+      "by_agent": {
+        "Hermes": 12
+      },
+      "source": "hermes-user",
+      "bytes": 5378,
+      "sha256": "eb01f1a659d2ec7a67fd70aa1b830a7839fd88a3a4b3ab777384521dfbf1689f",
+      "description": "Use when logging into Hermes model-provider credentials."
+    },
+    {
+      "rank": 11,
+      "name": "reverse-engineer-anything",
+      "slug": "11-reverse-engineer-anything",
+      "repo_path": "skills/11-reverse-engineer-anything/SKILL.md",
+      "hits": 9,
+      "sessions": 6,
+      "by_agent": {
+        "Codex": 9
+      },
+      "source": "agents-user",
+      "bytes": 13580,
+      "sha256": "46b495fe6459c283c1432294ebe67799a54391cd2ded197ee7df3f8ac0a8ac8f",
+      "description": "Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA. Use shipped-artifact or requested runtime evidence t..."
+    },
+    {
+      "rank": 12,
+      "name": "test-driven-development",
+      "slug": "12-test-driven-development",
+      "repo_path": "skills/12-test-driven-development/SKILL.md",
+      "hits": 8,
+      "sessions": 6,
+      "by_agent": {
+        "Hermes": 8
+      },
+      "source": "hermes-user",
+      "bytes": 10300,
+      "sha256": "649e6ab89bd8aaad2f9b162c60321f227cff8a8cda56393f07a81d1c6825a692",
+      "description": "TDD: enforce RED-GREEN-REFACTOR, tests before code."
+    },
+    {
+      "rank": 13,
+      "name": "systematic-debugging",
+      "slug": "13-systematic-debugging",
+      "repo_path": "skills/13-systematic-debugging/SKILL.md",
+      "hits": 8,
+      "sessions": 5,
+      "by_agent": {
+        "Hermes": 8
+      },
+      "source": "hermes-user",
+      "bytes": 14059,
+      "sha256": "bd480f51a2e9969c88544003c30b7539b7df0b7358703f99b0495514c2dd878a",
+      "description": "4-phase root cause debugging: understand bugs before fixing."
+    },
+    {
+      "rank": 14,
+      "name": "google-workspace",
+      "slug": "14-google-workspace",
+      "repo_path": "skills/14-google-workspace/SKILL.md",
+      "hits": 8,
+      "sessions": 4,
+      "by_agent": {
+        "Hermes": 8
+      },
+      "source": "hermes-user",
+      "bytes": 14241,
+      "sha256": "4ab062fe5131d123a6c4f1297e58c7f75b8d517fd282b68547da7ebfabb2a0b9",
+      "description": "Gmail, Calendar, Drive, Docs, Sheets via gws CLI or Python."
+    },
+    {
+      "rank": 15,
+      "name": "local-llm-ops",
+      "slug": "15-local-llm-ops",
+      "repo_path": "skills/15-local-llm-ops/SKILL.md",
+      "hits": 6,
+      "sessions": 6,
+      "by_agent": {
+        "Antigravity": 6
+      },
+      "source": "gemini-user",
+      "bytes": 6833,
+      "sha256": "7d454eaf2997458f07286338ccbe5aa7ff58bedc3c6303638f3f52be9350360a",
+      "description": "Diagnose, start, autostart, and wire local LLM gateways on a Windows workstation (<DEV_DRIVE>\\llama-win, qwen4-unsloth on 18190, llama-local gate.py on 8080,..."
+    },
+    {
+      "rank": 16,
+      "name": "grok-cloud-via-terminal",
+      "slug": "16-grok-cloud-via-terminal",
+      "repo_path": "skills/16-grok-cloud-via-terminal/SKILL.md",
+      "hits": 6,
+      "sessions": 6,
+      "by_agent": {
+        "Hermes": 6
+      },
+      "source": "hermes-user",
+      "bytes": 2620,
+      "sha256": "d19c8c7791a7c6c051ebbf8a1fb343d7c95869c05affa2fbe769a055a7be46a0",
+      "description": "Ask the Grok cloud via grok -p when a problem is too hard."
+    },
+    {
+      "rank": 17,
+      "name": "gcloud-adc",
+      "slug": "17-gcloud-adc",
+      "repo_path": "skills/17-gcloud-adc/SKILL.md",
+      "hits": 6,
+      "sessions": 3,
+      "by_agent": {
+        "Hermes": 6
+      },
+      "source": "hermes-user",
+      "bytes": 6331,
+      "sha256": "4b1a8c2e3d952e7fb0c9e1457161e02ee5ff2ffb7c7a2a245cfe29729542d933",
+      "description": "Use when ADC warnings fire. A later Vertex 429 is not ADC."
+    },
+    {
+      "rank": 18,
+      "name": "gdrive",
+      "slug": "18-gdrive",
+      "repo_path": "skills/18-gdrive/SKILL.md",
+      "hits": 5,
+      "sessions": 5,
+      "by_agent": {
+        "Antigravity": 5
+      },
+      "source": "gemini-plugins",
+      "bytes": 12279,
+      "sha256": "2a572a97acb2b13e0a2f80981e9efeece3c820b6cd55186143087007b1493c21",
+      "description": "Browse, search, and manage Google Drive files and folders. Use when the user shares a drive.google.com URL, asks what is in a folder, wants a file found, dow..."
+    },
+    {
+      "rank": 19,
+      "name": "asus-aura-recovery",
+      "slug": "19-asus-aura-recovery",
+      "repo_path": "skills/19-asus-aura-recovery/SKILL.md",
+      "hits": 5,
+      "sessions": 4,
+      "by_agent": {
+        "Codex": 5
+      },
+      "source": "codex-user",
+      "bytes": 7134,
+      "sha256": "5221fd36415e90cc9c35419680071611d81cd59c06a98901f9a22ef1b563411c",
+      "description": "排查和修复 ASUS Armoury Crate/Aura Sync 无可用设备、主板设备页加载失败，以及 LightingService 初始化卡住。复用 ASUS ROG CROSSHAIR X870E APEX 主板的已验证恢复案例；不用于泛化硬件故障或自动刷写固件。"
+    },
+    {
+      "rank": 20,
+      "name": "imagegen",
+      "slug": "20-imagegen",
+      "repo_path": "skills/20-imagegen/SKILL.md",
+      "hits": 4,
+      "sessions": 4,
+      "by_agent": {
+        "Codex": 4
+      },
+      "source": "codex-user",
+      "bytes": 19201,
+      "sha256": "681ddb4ad6d06a2acc78a3535b583f8d0c1ea800ecda3d56370d3310fd2cd4ba",
+      "description": "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparen..."
+    },
+    {
+      "rank": 21,
+      "name": "obsidian-second-brain",
+      "slug": "21-obsidian-second-brain",
+      "repo_path": "skills/21-obsidian-second-brain/SKILL.md",
+      "hits": 4,
+      "sessions": 4,
+      "by_agent": {
+        "Codex": 4
+      },
+      "source": "codex-user",
+      "bytes": 1721,
+      "sha256": "f1729e3fb05a14e685bda21ab25f20ef22ee043bcb3249361a4d0e6454922241",
+      "description": "查询本地 Obsidian 第二大脑（<PRIVATE_REPO>）里的既有笔记、偏好和项目决定，给出原文、行号及 Obsidian 链接。也可按用户明确要求保存或检索与 DSH 共享的本机待导入草稿。"
+    },
+    {
+      "rank": 22,
+      "name": "dsh-desktop-host",
+      "slug": "22-dsh-desktop-host",
+      "repo_path": "skills/22-dsh-desktop-host/SKILL.md",
+      "hits": 4,
+      "sessions": 4,
+      "by_agent": {
+        "Hermes": 4
+      },
+      "source": "hermes-user",
+      "bytes": 1909,
+      "sha256": "3b996e0147994b965159de938282dc51ae05dc829bdd08007100d70dbde21921",
+      "description": "Use when patching DSH desktop shell or swapping app.asar."
+    },
+    {
+      "rank": 23,
+      "name": "email-inbox-triage",
+      "slug": "23-email-inbox-triage",
+      "repo_path": "skills/23-email-inbox-triage/SKILL.md",
+      "hits": 4,
+      "sessions": 4,
+      "by_agent": {
+        "Hermes": 4
+      },
+      "source": "hermes-user",
+      "bytes": 5506,
+      "sha256": "24d6729f777b92f4bacbb78f98b38483da826101e3d83a1b04ff6014d13b1ac6",
+      "description": "Triage an inbox: prioritize threads, draft replies safely."
+    },
+    {
+      "rank": 24,
+      "name": "himalaya",
+      "slug": "24-himalaya",
+      "repo_path": "skills/24-himalaya/SKILL.md",
+      "hits": 4,
+      "sessions": 4,
+      "by_agent": {
+        "Hermes": 4
+      },
+      "source": "hermes-user",
+      "bytes": 7272,
+      "sha256": "0f6c9bb4c0a5c4f4627e139b6beb2b1ba0addd7145895196528b8125929e3837",
+      "description": "Himalaya CLI: IMAP/SMTP email from terminal."
+    },
+    {
+      "rank": 25,
+      "name": "agy-customizations",
+      "slug": "25-agy-customizations",
+      "repo_path": "skills/25-agy-customizations/SKILL.md",
+      "hits": 4,
+      "sessions": 4,
+      "by_agent": {
+        "Antigravity": 4
+      },
+      "source": "gemini-builtin",
+      "bytes": 5598,
+      "sha256": "1d1811ded3584ec955e925ea8b1347a3434ba6b153e182d3a159aae15fe728ad",
+      "description": "Comprehensive guide and reference for the Antigravity Customization System. Use to explain how customizations work, their loading priority, discovery mechani..."
+    },
+    {
+      "rank": 26,
+      "name": "skill-creator",
+      "slug": "26-skill-creator",
+      "repo_path": "skills/26-skill-creator/SKILL.md",
+      "hits": 4,
+      "sessions": 3,
+      "by_agent": {
+        "Codex": 4
+      },
+      "source": "codex-user",
+      "bytes": 15311,
+      "sha256": "6656e54755638e8efcf275a472b9672eaa8a9a1b9e59dc210e275b03b59e1e66",
+      "description": "Create or update a Codex skill with appropriately scoped instructions and any needed supporting resources."
+    },
+    {
+      "rank": 27,
+      "name": "github",
+      "slug": "27-github",
+      "repo_path": "skills/27-github/SKILL.md",
+      "hits": 4,
+      "sessions": 2,
+      "by_agent": {
+        "Hermes": 4
+      },
+      "source": "hermes-user",
+      "bytes": 2446,
+      "sha256": "9d70e7c842fe7db75b5a50526552a69862f5bcfc1e59aa93785241649a09d5a3",
+      "description": "GitHub via gh CLI: PRs, issues, reviews, repos, auth."
+    },
+    {
+      "rank": 28,
+      "name": "inspecting-hermes-desktop-dom",
+      "slug": "28-inspecting-hermes-desktop-dom",
+      "repo_path": "skills/28-inspecting-hermes-desktop-dom/SKILL.md",
+      "hits": 3,
+      "sessions": 3,
+      "by_agent": {
+        "Hermes": 3
+      },
+      "source": "hermes-user",
+      "bytes": 6250,
+      "sha256": "8dfdcf2fe3797beec4297ce629e62395d7a69ec2691fc00ef25bc6273139cbc4",
+      "description": "Read the live Hermes desktop DOM/CSS over CDP."
+    },
+    {
+      "rank": 29,
+      "name": "chrome-devtools",
+      "slug": "29-chrome-devtools",
+      "repo_path": "skills/29-chrome-devtools/SKILL.md",
+      "hits": 3,
+      "sessions": 3,
+      "by_agent": {
+        "Antigravity": 3
+      },
+      "source": "gemini-plugins",
+      "bytes": 4351,
+      "sha256": "69a65d0276dd2b6a2fff9889d45be154754b7eb589ca019346cdc9319e6439bb",
+      "description": "Uses Chrome DevTools via MCP for efficient debugging, troubleshooting and browser automation. Use when debugging web pages, automating browser interactions,..."
+    },
+    {
+      "rank": 30,
+      "name": "hyperframes",
+      "slug": "30-hyperframes",
+      "repo_path": "skills/30-hyperframes/SKILL.md",
+      "hits": 3,
+      "sessions": 3,
+      "by_agent": {
+        "Codex": 3
+      },
+      "source": "codex-plugins",
+      "bytes": 21491,
+      "sha256": "ce7dbbc9229a8fbf3e0dea8724bd8bbf8b059c031ac8be717a283a246b5355d8",
+      "description": "Create video compositions, animations, title cards, overlays, captions, voiceovers, audio-reactive visuals, and scene transitions in HyperFrames HTML. Use wh..."
+    },
+    {
+      "rank": 31,
+      "name": "antigravity-guide",
+      "slug": "31-antigravity-guide",
+      "repo_path": "skills/31-antigravity-guide/SKILL.md",
+      "hits": 3,
+      "sessions": 3,
+      "by_agent": {
+        "Antigravity": 3
+      },
+      "source": "gemini-builtin",
+      "bytes": 8863,
+      "sha256": "6d1180a356d8783cf94a7779276706400f3d69c0a453208ae4d5f6f5e0d7413b",
+      "description": "Guide and live docs workflow for Google Antigravity (AGY, `agy` CLI, App, IDE, extensions, Python SDK). Activate for questions on Antigravity features, model..."
+    },
+    {
+      "rank": 32,
+      "name": "repo-search",
+      "slug": "32-repo-search",
+      "repo_path": "skills/32-repo-search/SKILL.md",
+      "hits": 3,
+      "sessions": 2,
+      "by_agent": {
+        "Codex": 3
+      },
+      "source": "gemini-user",
+      "bytes": 2092,
+      "sha256": "c2cec4a4d5c506d40309a9cc2c6a7e7deb4a9f567c5179ec0589339da6d657dd",
+      "description": "Search Windows codebases locally. Use for multi-symbol lookups, locating definitions and references, tracing features, and cross-file refactors. 批量检索代码、查找函数或..."
+    },
+    {
+      "rank": 33,
+      "name": "requesting-code-review",
+      "slug": "33-requesting-code-review",
+      "repo_path": "skills/33-requesting-code-review/SKILL.md",
+      "hits": 3,
+      "sessions": 2,
+      "by_agent": {
+        "Hermes": 3
+      },
+      "source": "hermes-user",
+      "bytes": 8781,
+      "sha256": "1e26ced9f05e357950e035b93ad1a937dd8a9e578a44d3c8d4fa734a09b7f814",
+      "description": "Pre-commit review: security scan, quality gates, auto-fix."
+    },
+    {
+      "rank": 34,
+      "name": "windows-desktop-admin",
+      "slug": "34-windows-desktop-admin",
+      "repo_path": "skills/34-windows-desktop-admin/SKILL.md",
+      "hits": 3,
+      "sessions": 2,
+      "by_agent": {
+        "Hermes": 3
+      },
+      "source": "hermes-user",
+      "bytes": 6510,
+      "sha256": "bd5f6f3a4d64ba03c53ae5e5339e8a1c4eca35e9345c0a5457be5b682f65bcc3",
+      "description": "Use when tuning Windows display/WoL/RustDesk. Audit/set."
+    },
+    {
+      "rank": 35,
+      "name": "codebase-inspection",
+      "slug": "35-codebase-inspection",
+      "repo_path": "skills/35-codebase-inspection/SKILL.md",
+      "hits": 2,
+      "sessions": 2,
+      "by_agent": {
+        "Hermes": 2
+      },
+      "source": "hermes-user",
+      "bytes": 3612,
+      "sha256": "d62554263461919dff7d77c3c0c284c2190c894f312a84d7a770a030dab642dc",
+      "description": "Inspect codebases w/ pygount: LOC, languages, ratios."
+    },
+    {
+      "rank": 36,
+      "name": "hermes-agent-skill-authoring",
+      "slug": "36-hermes-agent-skill-authoring",
+      "repo_path": "skills/36-hermes-agent-skill-authoring/SKILL.md",
+      "hits": 2,
+      "sessions": 2,
+      "by_agent": {
+        "Hermes": 2
+      },
+      "source": "hermes-user",
+      "bytes": 14537,
+      "sha256": "1f8d0be987c7c2d6095849ebb6dc8ff908ca1a43bdcc300fa936922c14271ecd",
+      "description": "Author in-repo SKILL.md files: frontmatter and structure."
+    },
+    {
+      "rank": 37,
+      "name": "maps",
+      "slug": "37-maps",
+      "repo_path": "skills/37-maps/SKILL.md",
+      "hits": 2,
+      "sessions": 2,
+      "by_agent": {
+        "Hermes": 2
+      },
+      "source": "hermes-user",
+      "bytes": 6705,
+      "sha256": "775ef9f79be9cd147bc81e0c4a4ef952230a04736a6082f44dbac78554ef89ab",
+      "description": "Geocode, POIs, routes, timezones via OpenStreetMap/OSRM."
+    },
+    {
+      "rank": 38,
+      "name": "obsidian",
+      "slug": "38-obsidian",
+      "repo_path": "skills/38-obsidian/SKILL.md",
+      "hits": 2,
+      "sessions": 2,
+      "by_agent": {
+        "Hermes": 2
+      },
+      "source": "hermes-user",
+      "bytes": 3092,
+      "sha256": "7aea4e8f89f94ab2876d79898d10a5d4cdab31390c53f72ad6934b071179f826",
+      "description": "Read, search, create, and edit notes in the Obsidian vault."
+    },
+    {
+      "rank": 39,
+      "name": "pdf",
+      "slug": "39-pdf",
+      "repo_path": "skills/39-pdf/SKILL.md",
+      "hits": 2,
+      "sessions": 2,
+      "by_agent": {
+        "Codex": 2
+      },
+      "source": "hermes-user",
+      "bytes": 15308,
+      "sha256": "11126ee5460ff6b0699514198a46ac7c2ff2dd4c6c03ac99b81ac3f5b9d37cf3",
+      "description": "PDF files: create, read, merge, fill, OCR, edit text."
+    },
+    {
+      "rank": 40,
+      "name": "xurl",
+      "slug": "40-xurl",
+      "repo_path": "skills/40-xurl/SKILL.md",
+      "hits": 2,
+      "sessions": 2,
+      "by_agent": {
+        "Hermes": 2
+      },
+      "source": "hermes-user",
+      "bytes": 16336,
+      "sha256": "e79772ca1e2afadaf9f242184651f4cddf0aa8524319157cffc10e037d420489",
+      "description": "X/Twitter via xurl CLI: raw post search, posting, DM, media."
+    },
+    {
+      "rank": 41,
+      "name": "hyperframes-cli",
+      "slug": "41-hyperframes-cli",
+      "repo_path": "skills/41-hyperframes-cli/SKILL.md",
+      "hits": 2,
+      "sessions": 2,
+      "by_agent": {
+        "Codex": 2
+      },
+      "source": "codex-plugins",
+      "bytes": 6986,
+      "sha256": "253ff75cd896b2290e5247c4ec63fc1341ac14d891fd5fb06ba04e59e49e4ab5",
+      "description": "HyperFrames CLI tool — hyperframes init, lint, inspect, preview, render, transcribe, tts, doctor, browser, info, upgrade, compositions, docs, benchmark. Use..."
+    },
+    {
+      "rank": 42,
+      "name": "write-page",
+      "slug": "42-write-page",
+      "repo_path": "skills/42-write-page/SKILL.md",
+      "hits": 2,
+      "sessions": 2,
+      "by_agent": {
+        "Codex": 2
+      },
+      "source": "codex-plugins",
+      "bytes": 4620,
+      "sha256": "30ef4d9883ff567045df42729317e5cd1c8abd4cfdd333cd383fd7372a3bb053",
+      "description": "Create or edit Pages. Save separate notes users ask to keep here, including when they accept an offer and want only a short chat reply. Use for requested Spa..."
+    },
+    {
+      "rank": 43,
+      "name": "aura-cli",
+      "slug": "43-aura-cli",
+      "repo_path": "skills/43-aura-cli/SKILL.md",
+      "hits": 2,
+      "sessions": 1,
+      "by_agent": {
+        "Codex": 2
+      },
+      "source": "agents-user",
+      "bytes": 1501,
+      "sha256": "125245c28c108eb8f28be6ce91f16fafc972a6adf67da46196851a42bce66fa4",
+      "description": "本机 ASUS Aura Sync 与 Armoury Crate 灯光控制。用户要求查询灯效、关灯、代码专注、赛车温感、Apple Music 原生律动、同步辨色或恢复自动联动时使用。"
+    },
+    {
+      "rank": 44,
+      "name": "claude-design",
+      "slug": "44-claude-design",
+      "repo_path": "skills/44-claude-design/SKILL.md",
+      "hits": 2,
+      "sessions": 1,
+      "by_agent": {
+        "Hermes": 2
+      },
+      "source": "hermes-user",
+      "bytes": 25204,
+      "sha256": "7f298ce7f6b6c8bec086821fde283f41b02b10b15caa587c739ad0fe80e96ce7",
+      "description": "Design one-off HTML artifacts (landing, deck, prototype)."
+    },
+    {
+      "rank": 45,
+      "name": "grounded-citations",
+      "slug": "45-grounded-citations",
+      "repo_path": "skills/45-grounded-citations/SKILL.md",
+      "hits": 2,
+      "sessions": 1,
+      "by_agent": {
+        "Hermes": 2
+      },
+      "source": "hermes-user",
+      "bytes": 12644,
+      "sha256": "1e022ba6244fc68825127183d4632263f47d64dc857ea8d65c5e86d605b74f38",
+      "description": "Ground answers and documents in cited, verifiable sources."
+    },
+    {
+      "rank": 46,
+      "name": "organize-space",
+      "slug": "46-organize-space",
+      "repo_path": "skills/46-organize-space/SKILL.md",
+      "hits": 2,
+      "sessions": 1,
+      "by_agent": {
+        "Codex": 2
+      },
+      "source": "codex-plugins",
+      "bytes": 8959,
+      "sha256": "fe553fb15809c972ae528d64917489e958f8cbf9432629caa79fd6da6b207da4",
+      "description": "Organize existing ChatGPT Pages and Space structure when the user requests changes to that structure. Do not use for ordinary chat drafts or advice; a select..."
+    },
+    {
+      "rank": 47,
+      "name": "blocked-page-recovery",
+      "slug": "47-blocked-page-recovery",
+      "repo_path": "skills/47-blocked-page-recovery/SKILL.md",
+      "hits": 1,
+      "sessions": 1,
+      "by_agent": {
+        "Hermes": 1
+      },
+      "source": "hermes-user",
+      "bytes": 5175,
+      "sha256": "b71179e82ff27c002e6593e792d9a64dad9a444901b8938f30204fa115592061",
+      "description": "Use when a fetch fails: 403/429, paywall, WAF, bot wall."
+    },
+    {
+      "rank": 48,
+      "name": "local-model-reasoning-effort-500",
+      "slug": "48-local-model-reasoning-effort-500",
+      "repo_path": "skills/48-local-model-reasoning-effort-500/SKILL.md",
+      "hits": 1,
+      "sessions": 1,
+      "by_agent": {
+        "Hermes": 1
+      },
+      "source": "hermes-user",
+      "bytes": 7631,
+      "sha256": "fc354cb1713eb507a09bbd906f49f72657bd3542193a9115b5ce3d547de69f7e",
+      "description": "Local GGUF model 500s on unexpected reasoning effort."
+    },
+    {
+      "rank": 49,
+      "name": "spike",
+      "slug": "49-spike",
+      "repo_path": "skills/49-spike/SKILL.md",
+      "hits": 1,
+      "sessions": 1,
+      "by_agent": {
+        "Hermes": 1
+      },
+      "source": "hermes-user",
+      "bytes": 8723,
+      "sha256": "573d8fc0d6699eaf5308e742402bc02c883152ffeebe14607f164c6c538495c2",
+      "description": "Throwaway experiments to validate an idea before build."
+    },
+    {
+      "rank": 50,
+      "name": "gcloud",
+      "slug": "50-gcloud",
+      "repo_path": "skills/50-gcloud/SKILL.md",
+      "hits": 1,
+      "sessions": 1,
+      "by_agent": {
+        "Antigravity": 1
+      },
+      "source": "gemini-plugins",
+      "bytes": 15610,
+      "sha256": "ac2073b917877468e4b238dec7ead07ac5ee167d8c58dbd4168db0147b6f9f22",
+      "description": "Provides safety-critical validation, guardrails, and data reduction for gcloud CLI operations across Google Cloud Platform (GCP) services and infrastructure...."
+    }
+  ]
+}

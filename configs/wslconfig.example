@@ -1,0 +1,29 @@
+# Sanitized WSL2 configuration template for high-memory developer workstations
+# Copy to: %USERPROFILE%\.wslconfig
+# Apply with: wsl --shutdown
+#
+# Notes:
+# - Replace <DEV_DRIVE> with your dedicated NVMe / ReFS Dev Drive letter (e.g., E).
+# - Windows .wslconfig requires doubled backslashes (\\) in paths.
+# - Tune `memory` to ~75-80% of host RAM (38GB example targets a 48GB DDR5 host).
+
+[wsl2]
+# Mirror host network stack (loopback, VPN/proxy, LAN visibility without NAT translation)
+networkingMode=mirrored
+autoProxy=true
+# Disable DNS tunneling if using a local split-tunnel proxy to avoid sporadic DNS stalls
+dnsTunneling=false
+
+# Memory & swap allocation (sized for 48 GB host RAM; adjust for your system)
+memory=38GB
+swap=16GB
+swapFile=<DEV_DRIVE>:\\WSL\\swap.vhdx
+
+# Full kernel preemption lowers tail latency for interactive shells and parallel agent tool calls
+kernelCommandLine=preempt=full
+
+[experimental]
+# Gradually return cached Linux page memory back to Windows when idle
+autoMemoryReclaim=gradual
+# Automatically reclaim freed disk blocks inside ext4.vhdx
+sparseVhd=true

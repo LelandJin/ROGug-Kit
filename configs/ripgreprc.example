@@ -1,0 +1,20 @@
+# Global ripgrep defaults for fast, noise-free AI agent & workstation searches
+# Copy to: %USERPROFILE%\.ripgreprc
+# Activate via: RIPGREP_CONFIG_PATH=%USERPROFILE%\.ripgreprc
+
+# Case-insensitive unless the pattern contains an uppercase character
+--smart-case
+
+# Prevent minified single-line files from flooding LLM context windows
+--max-columns=400
+--max-columns-preview
+
+# Skip VCS metadata, dependency trees, build artifacts, lockfiles, and sandbox guards
+--glob=!.git/*
+--glob=!node_modules/*
+--glob=!__pycache__/*
+--glob=!*.min.js
+--glob=!*.min.css
+--glob=!*.map
+--glob=!*.lock
+--glob=!*.guard

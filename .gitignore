@@ -1,0 +1,38 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Compiled native launcher artifacts (build locally via rkit/native/build-native.ps1)
+rkit/rkit.exe
+rkit/rkit
+rkit/native/rkit.exe
+rkit/native/rkit
+*.obj
+*.o
+*.pdb
+*.ilk
+
+# Local user configs & secrets
+config.json
+rkit.config.json
+.env
+.env.*
+
+# Databases & temporary logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

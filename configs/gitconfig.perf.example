@@ -1,0 +1,38 @@
+# High-performance Git configuration template for Windows 11 + Dev Drive workstations
+# Usage:
+#   Option A (recommended): Copy to %USERPROFILE%\.gitconfig.perf and include from %USERPROFILE%\.gitconfig:
+#     [include]
+#         path = .gitconfig.perf
+#   Option B: Merge the sections below into your existing %USERPROFILE%\.gitconfig.
+
+[feature]
+	# Enables untracked cache, index v4, and commit-graph optimizations for large repositories
+	manyFiles = true
+
+[core]
+	preloadIndex = true
+	untrackedCache = true
+	# Prevents MAX_PATH (260-char) failures in deep Node/Rust/Java trees on Windows
+	longpaths = true
+	# Optional: uncomment to enable built-in background filesystem monitor (Git >= 2.37)
+	# fsmonitor = true
+
+[index]
+	# Prefix-compressed index reduces disk I/O on large working trees
+	version = 4
+
+[fetch]
+	# Keep commit-graph fresh automatically for instant git log / merge-base queries
+	writeCommitGraph = true
+	# Parallelize submodule and multi-remote fetches on high-core-count CPUs
+	parallel = 8
+
+[status]
+	# Avoid costly recursive submodule scans during frequent agent `git status` checks
+	submoduleSummary = false
+
+# Optional: uncomment if routing Git traffic through a local proxy
+# [http]
+# 	proxy = http://127.0.0.1:<PROXY_PORT>
+# [https]
+# 	proxy = http://127.0.0.1:<PROXY_PORT>

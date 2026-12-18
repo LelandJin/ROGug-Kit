@@ -1,0 +1,22 @@
+{
+  "disks": [],
+  "wsl_distro": "",
+  "proxy_url": "",
+  "llm_endpoints": [
+    {
+      "name": "llama-server",
+      "host": "127.0.0.1",
+      "port": 8080,
+      "health_url": "http://127.0.0.1:8080/health"
+    },
+    {
+      "name": "ollama",
+      "host": "127.0.0.1",
+      "port": 11434,
+      "health_url": "http://127.0.0.1:11434/api/tags"
+    }
+  ],
+  "pid_files": {},
+  "codex_config_path": "",
+  "bench_repo": ""
+}
