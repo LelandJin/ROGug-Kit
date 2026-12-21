@@ -1,5 +1,7 @@
 # ROGug Kit (`rkit`)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 English | [简体中文](README.zh-CN.md)
 
 **ROGug Kit (`rkit`)** is a lightweight, zero-dependency CLI acceleration toolkit, Windows 11 + WSL2 workstation tuning blueprint, and curated collection of **50 sanitized AI coding agent skills** — engineered from real cross-agent telemetry (**663 sessions / 31,671 tool calls**).
@@ -136,7 +138,7 @@ ROGug-Kit/
 ├── install.ps1            # Windows installer (-Native, -InstallRipgrepConfig, -AddToPath)
 ├── README.md              # English documentation
 ├── README.zh-CN.md        # Simplified Chinese documentation
-└── LICENSE                # MIT License
+└── LICENSE                # MITNC-1.0 License
 ```
 
 ---
@@ -151,4 +153,4 @@ python -m unittest discover -s tests -v
 
 ## License
 
-Released under the [MIT License](LICENSE).
+Released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) (`LicenseRef-MITNC-1.0`).

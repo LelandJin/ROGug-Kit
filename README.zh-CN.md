@@ -1,5 +1,7 @@
 # ROGug Kit (`rkit`)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 [English](README.md) | 简体中文
 
 **ROGug Kit (`rkit`)** 是一套面向高端 **Windows 11 + WSL2** 工程工作站的轻量级、零外部依赖 CLI 加速工具集、系统调优蓝图以及 **50 份脱敏高频 AI Agent 技能（`SKILL.md`）合集**——基于 **663 次真实跨 Agent 会话 / 31,671 次工具调用** 的遥测数据反向设计。
@@ -136,7 +138,7 @@ ROGug-Kit/
 ├── install.ps1            # Windows 安装脚本（支持 -Native / -InstallRipgrepConfig / -AddToPath）
 ├── README.md              # 英文文档
 ├── README.zh-CN.md        # 简体中文文档
-└── LICENSE                # MIT 许可证
+└── LICENSE                # MITNC-1.0 协议
 ```
 
 ---
@@ -151,4 +153,4 @@ python -m unittest discover -s tests -v
 
 ## 许可证
 
-本项目基于 [MIT License](LICENSE) 开源发布。
+本项目基于 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（`LicenseRef-MITNC-1.0`）发布。
