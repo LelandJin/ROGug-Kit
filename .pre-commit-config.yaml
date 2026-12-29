@@ -3,3 +3,4 @@ repos:
     rev: v8.24.2
     hooks:
       - id: gitleaks-system
+        pass_filenames: false
